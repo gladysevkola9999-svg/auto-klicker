@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.McAutoClicker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#FF7CFC00</item>
+        <item name="android:colorAccent">#FF7CFC00</item>
+        <item name="android:windowBackground">#FF101418</item>
+        <item name="android:statusBarColor">#FF101418</item>
+        <item name="android:navigationBarColor">#FF101418</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

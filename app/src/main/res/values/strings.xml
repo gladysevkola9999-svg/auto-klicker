@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Автокликер MC</string>
+    <string name="accessibility_label">Автокликер MC — нажатия</string>
+    <string name="accessibility_description">Служба нужна, чтобы приложение могло нажимать на экран за вас, пока вы держите палец на плавающем кружке. Приложение не читает текст на экране и не передаёт данные никуда.</string>
+</resources>
